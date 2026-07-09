@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diroom Digital Card</title>
+    <link rel="stylesheet" href="Kangchul.css">
+</head>
+<body>
+
+<div class="card">
+    <!-- 사진 영역 -->
+    <div class="photo-section">
+        <img src="Koba.jpg" alt="김강철" class="profile-img">
+        <div class="logo-badge">
+            <img src="logo.png" alt="Diroom">
+        </div>
+    </div>
+
+    <!-- 연락처 영역 -->
+    <div class="contact-section">
+        <div class="row"><span>휴대전화</span> <a href="tel:010-2305-2203">010-2305-2203</a></div>
+        <div class="row"><span>이메일</span> <a href="mailto:diroomoffice@gmail.com">diroomoffice@gmail.com</a></div>
+        <div class="row"><span>유튜브</span> <a href="https://www.youtube.com/@Diroom_official">Diroom Youtube</a></div>
+        <div class="row"><span>인스타그램</span> <a href="https://www.instagram.com/?utm_source=pwa_homescreen&__pwa=1">Diroom Instagram</a></div>
+        <div class="row"><span>홈페이지</span> <a href="https://diroom.co.kr">Diroom Shop</a></div>
+        <div class="row addr"><span>주소</span> <span>경기 용인시 처인구 모현읍 초하로 42-1 (다동)</span></div>
+    </div>
+
+    <!-- 소개 영역 -->
+    <div class="bio-section">
+        <div class="section-title">ABOUT ME</div>
+        <div class="brand-desc">Diroom 브랜드 총 관리자, <b>김강철</b>입니다.</div>
+        <p class="desc-text">최상의 소재와 모던한 감각으로 공간의 가치를 높이는 소파를 설계합니다.</p>
+    </div>
+
+    <!-- 소파 갤러리 -->
+<div class="sofa-gallery">
+    <div class="sofa-item" onclick="showModal('base.jpg', '베이스 소파', '카우치형 소파이며 모든 쿠션은 원하는 곳에 둘 수 있는 모듈형 하이모던 소파입니다. 각 쿠션의 볼륨감이 살아있어 시각적으로나 실제 사용 시 편안함을 강조한 제품입니다.')">베이스 소파</div>
+    <div class="sofa-item" onclick="showModal('angel.jpg', '엔젤 소파', '디룸의 가장 상징적인 모델이며, 인체공학적으로 설계된 등받이는 허리와 목을 불편함 없이 잡아주는 하이벡 소파 입니다.')">엔젤 소파</div>
+</div>
+
+<!-- 모달 창 -->
+<div id="modal" onclick="this.style.display='none'">
+    <div class="modal-content" onclick="event.stopPropagation()">
+        <!-- 팝업에 나타날 소파 이미지 -->
+        <img id="modal-img" src="" alt="소파 이미지" style="width: 100%; height: 180px; object-fit: cover; border-radius: 12px; margin-bottom: 15px;">
+        <h3 id="modal-title" style="margin: 0 0 8px 0; color: #2a7a72;"></h3>
+        <p id="modal-desc" style="margin: 0; font-size: 0.9em; color: #555; line-height: 1.4;"></p>
+        <button onclick="document.getElementById('modal').style.display='none'">닫기</button>
+    </div>
+</div>
+
+<script>
+    function showModal(imgSrc, title, desc) {
+        document.getElementById('modal-img').src = imgSrc;
+        document.getElementById('modal-title').innerText = title;
+        document.getElementById('modal-desc').innerText = desc;
+        document.getElementById('modal').style.display = 'flex';
+    }
+</script>
+</body>
+</html>

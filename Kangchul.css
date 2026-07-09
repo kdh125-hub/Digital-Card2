@@ -1,0 +1,69 @@
+:root {
+    --bg-color: #004c48; 
+    --text-color: #ffffff;
+    --accent-color: #e0f2f1;
+}
+
+.row { 
+    display: flex; 
+    justify-content: space-between; 
+    padding: 12px 0; 
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+    align-items: flex-start; /* 주소가 여러 줄일 때 정렬 맞춤 */
+}
+
+.row span { min-width: 70px; } /* 왼쪽 라벨의 너비를 고정하여 정렬 */
+
+body {
+    font-family: 'Pretendard', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    margin: 0; padding: 40px 20px;
+    display: flex; justify-content: center;
+}
+
+.card {
+    width: 100%; max-width: 400px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    padding: 30px; border-radius: 30px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+
+/* 프로필 사진 섹션 */
+.photo-section {
+    position: relative; width: 100%; height: 280px;
+    border-radius: 20px; overflow: hidden; margin-bottom: 25px;
+}
+.profile-img { width: 100%; height: 100%; object-fit: cover; }
+
+.logo-badge {
+    position: absolute; bottom: 15px; right: 15px;
+    width: 60px; height: 60px; background: white;
+    padding: 5px; border-radius: 12px;
+}
+.logo-badge img { width: 100%; height: 100%; object-fit: contain; }
+
+/* 연락처 */
+.row { display: flex; justify-content: space-between; padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,0.2); }
+.row a { color: var(--accent-color); text-decoration: none; font-weight: 600; }
+.addr { font-size: 0.85em; opacity: 0.8; }
+
+/* 소개글 */
+.section-title { font-size: 0.8em; letter-spacing: 2px; opacity: 0.7; margin-bottom: 10px; text-align: center; }
+.brand-desc { font-size: 1.1em; margin-bottom: 10px; }
+.desc-text { line-height: 1.5; font-size: 0.95em; opacity: 0.9; }
+
+/* 갤러리 */
+.sofa-gallery { display: flex; gap: 15px; justify-content: center; margin-top: 30px; }
+.sofa-item {
+    width: 90px; height: 90px; background: rgba(255,255,255,0.2);
+    border-radius: 15px; display: flex; align-items: center; justify-content: center;
+    cursor: pointer; transition: 0.3s; font-size: 0.8em;
+}
+.sofa-item:hover { background: rgba(255,255,255,0.4); transform: scale(1.05); }
+
+/* 모달 */
+#modal { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.6); align-items: center; justify-content: center; }
+.modal-content { background: white; color: #333; padding: 30px; border-radius: 20px; width: 80%; max-width: 300px; text-align: center; }
+.modal-content button { margin-top: 20px; padding: 8px 20px; cursor: pointer; border: none; border-radius: 10px; background: var(--bg-color); color: white; }
